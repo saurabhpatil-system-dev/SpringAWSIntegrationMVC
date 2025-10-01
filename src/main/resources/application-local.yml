@@ -1,0 +1,12 @@
+spring:
+  config:
+    activate:
+      on-profile: local
+
+aws:
+  region: us-east-1
+  accessKeyId: 
+  secretAccessKey: 
+  # sessionToken: YOUR_SESSION_TOKEN
+
+S3_BUCKET: s3bucket-1oct-1
